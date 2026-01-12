@@ -6,18 +6,43 @@ import VerificationPage from "../pages/signup/VerificationPage";
 import VerifiedPage from "../pages/signup/VerifiedPage";
 import Protected from "../components/utilities/protectedRoutes";
 import VerifyEmailViaToken from "../pages/signup/VerifyEmailViaToken";
-import App from "../App";
 import DashboardIndex from "../pages/dashboard";
 import ErrorPage from "../pages/error-page";
 import GroupCards from "../pages/dashboard/group-cards";
 import SignUp from "../pages/signup/Index";
 import SignIn from "../pages/signin/Index";
 import { createBrowserRouter } from "react-router";
+import Home from "../pages/home";
+import MLAK from "../pages/mlak";
+import MLAKClientInfo from "../pages/mlak/stepTwo";
+import ParentalConsent from "../pages/mlak/stepThree";
+import ExHostingConsent from "../pages/mlak/stepFour";
+import MarketingConsent from "../pages/mlak/stepFive";
 
 export const router = createBrowserRouter([
   {
     path: "/",
-    element: <App />,
+    element: <Home />,
+  },
+  {
+    path: "/mlak",
+    element: <MLAK />,
+  },
+   {
+    path: "/mlak/clientinfo",
+    element: <MLAKClientInfo />,
+  },
+   {
+    path: "/mlak/parentalconsent",
+    element: <ParentalConsent />,
+  },
+  {
+    path: "/mlak/exHostingConsent",
+    element: <ExHostingConsent />,
+  },
+  {
+    path: "/mlak/marketing",
+    element: <MarketingConsent />,
   },
   {
     path: "/signup",
